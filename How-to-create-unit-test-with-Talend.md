@@ -28,10 +28,12 @@ This job should only output those items (from the main input flow) which are not
 ![image](https://user-images.githubusercontent.com/19587520/227860885-231b9465-db4f-4a61-aee2-e21550ecdba3.png)
 ## Step 2:
 ![image](https://user-images.githubusercontent.com/19587520/227861095-592f9a49-eeed-4899-9967-8f5bb735a417.png)
+
 Press Finish. Talend studio will create a TestCase skeleton automatically.
 # Reorganize components (For better visibility):
 ![image](https://user-images.githubusercontent.com/19587520/227862590-f75edb76-d776-408c-905a-477d0341e88a.png)
-Save after the changes.
+
+Save after doing the changes.
 # Add test instances:
 Go to configuration tab and open Test Case tab.
 Click input_file1 located under testcase-->Default and choose first input file using the file browser. Repeat the process for input_file2, reference_file1 and reference_file2. The reference files are the result outputs which this test case uses to compare to get the expected result.
