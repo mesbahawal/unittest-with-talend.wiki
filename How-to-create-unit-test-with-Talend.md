@@ -7,7 +7,7 @@ Mapping a main input flow with a lookup input flow where main input flow contain
 
 This job should only output those items (from the main input flow) which are not billed but updated, and the items which are newly created.
 
-Additional Info: unique row and sorting row are applied on the column - "item_id"
+**Additional Info:** unique row and sorting row are applied on the column - "item_id"
 
 ## Inside tRowGenerator_1 (incoming item stream):
 ![image](https://user-images.githubusercontent.com/19587520/227857669-4fd4ecf2-2b90-4756-aaed-59c5f677e6c4.png)
